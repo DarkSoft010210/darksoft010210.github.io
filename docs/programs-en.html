@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer programs · DarkSoft</title>
+  <meta name="description" content="Three reproducible integration ideas for developer programs, covering mobile file handling, duplicate CRM requests and SQLite restores from S3.">
+  <link rel="canonical" href="https://darksoft010210.github.io/programs-en.html">
+  <link rel="alternate" hreflang="ru" href="https://darksoft010210.github.io/programs.html">
+  <link rel="alternate" hreflang="en" href="https://darksoft010210.github.io/programs-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Developer programs · DarkSoft">
+  <meta property="og:description" content="Three reproducible integration ideas for developer programs, covering mobile file handling, duplicate CRM requests and SQLite restores from S3.">
+  <meta property="og:url" content="https://darksoft010210.github.io/programs-en.html">
+  <meta property="og:image" content="https://darksoft010210.github.io/programs-en.jpg">
+  <meta property="og:image:alt" content="Three DarkSoft projects for device testing, CRM integration and cloud storage">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafaf8">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="programs.css">
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <a class="skip" href="#examples">Skip to projects</a>
+  <header class="frame bar">
+    <a class="brand" href="./?lang=en"><img src="mark.svg" alt="" width="34" height="30">DarkSoft</a>
+    <nav>
+      <a href="./?lang=en">All projects</a>
+      <a class="user" href="https://github.com/DarkSoft010210">GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a id="lang" href="programs.html" hreflang="ru" lang="ru" aria-label="Русский">RU</a>
+    </nav>
+  </header>
+  <main class="frame">
+    <div class="mast">
+      <h1>Developer programs</h1>
+      <p>If you offer a free plan for developers, here are three ways I could put your service to the test.</p>
+      <a class="jump" href="#proposal">What to include <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="brief">
+      <section id="examples" tabindex="-1">
+        <article>
+          <div class="cover pricebook"><img width="340" height="230" alt="" src="art/pricebook.svg"></div>
+          <div>
+            <h2>Mobile CSV handling</h2>
+            <p>In Pricebook Diff, product P07 has two prices. On iPhone Safari and Android Chrome, I’d like to check that both source rows are visible and that a report with Cyrillic text can be saved and reopened.</p>
+            <div class="example">
+              <a href="https://darksoft010210.github.io/pricebook-diff/?lang=en&amp;filter=review">See both prices<svg aria-hidden="true"><use href="#out"/></svg></a>
+              <a href="https://github.com/DarkSoft010210/pricebook-diff/blob/main/tools/check_browser.py">Browser test<svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+            <details class="samples">
+              <summary>Two sample price lists</summary>
+              <div>
+                <a href="mobile-before.csv" download>Original CSV ↓</a>
+                <a href="mobile-after.csv" download>Updated CSV ↓</a>
+              </div>
+              <p>Save both files. Open “See both prices” and select “Choose two CSVs”. The new list gives P07 two prices, 21,900 and 20,900 RUB. Save the CSV report and look for the words <span lang="ru">Север</span> and <span lang="ru">Тёплый</span>.</p>
+            </details>
+          </div>
+        </article>
+        <article>
+          <div class="cover intake"><img width="340" height="230" alt="" src="art/intake.svg"></div>
+          <div>
+            <h2>Duplicate CRM requests</h2>
+            <p>Five sample messages produce two deals. A CRM sandbox with API access would let me check that a retry creates no extra deal and that a new price leaves the original request intact.</p>
+            <div class="example">
+              <a href="https://darksoft010210.github.io/n8n-crm-sheets-sync-templates/">View the log<svg aria-hidden="true"><use href="#out"/></svg></a>
+              <a href="https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates/blob/main/tests/test_catalogue.py">Intake test<svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div class="cover restore"><img width="340" height="230" alt="" src="art/restore.svg"></div>
+          <div>
+            <h2>Restoring from S3</h2>
+            <p>The demo simulates a download that stops halfway. Read access to a sample SQLite backup in an S3-compatible store would let me verify file size and checksum handling against a real endpoint.</p>
+            <div class="example">
+              <a href="https://darksoft010210.github.io/vps-docker-devops-toolkit/?copy=0905">Compare backups<svg aria-hidden="true"><use href="#out"/></svg></a>
+              <a href="https://github.com/DarkSoft010210/vps-docker-devops-toolkit/blob/main/tests/test_object_store.py">Storage test<svg aria-hidden="true"><use href="#out"/></svg></a>
+            </div>
+          </div>
+        </article>
+      </section>
+      <aside id="proposal" aria-labelledby="requirements" tabindex="-1">
+        <h2 id="requirements">What to include</h2>
+        <ul>
+          <li>Your service, a link to the official terms and the example you’d like to try.</li>
+          <li>Free quota and expiry. Does the plan require a card or start charging automatically?</li>
+          <li>Availability for a developer in Russia and the permissions your service needs.</li>
+        </ul>
+        <a class="solid" href="https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml">Suggest an integration<svg aria-hidden="true"><use href="#out"/></svg></a>
+        <p>Sign in to GitHub to submit. Issues are public. Leave out credentials, invite codes, personal details and private links.</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="frame">
+    <p>The demos use fictional data. A separate test environment is enough for these examples.</p>
+    <a href="https://github.com/DarkSoft010210/pricebook-diff/releases/tag/v1.0.0">Pricebook Diff on GitHub · MIT<svg aria-hidden="true"><use href="#out"/></svg></a>
+  </footer>
+</body>
+</html>

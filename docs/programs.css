@@ -1,0 +1,76 @@
+.mast h1 { font-size: clamp(49px, 5.6vw, 88px); text-wrap: balance }
+.mast p { width: min(40%, 450px) }
+.jump { display: none }
+.brief { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 31%); align-items: start; gap: clamp(38px, 5.3vw, 92px) }
+#examples, #proposal { scroll-margin-block: 18px }
+#examples { border-top: 1px solid var(--line) }
+article { display: grid; grid-template-columns: minmax(165px, 29%) 1fr; gap: clamp(20px, 2.2vw, 36px); align-items: start; padding: 28px 0 21px }
+article + article { border-top: 1px solid var(--line) }
+article p { margin: 11px 0 5px; max-width: 54ch }
+.cover { aspect-ratio: 1.24 }
+.example, .example a, footer a { display: flex; align-items: center }
+.example { gap: 5px 25px; flex-wrap: wrap }
+.example a, footer a, .jump { font-size: 15px; letter-spacing: -.015em; gap: 6px; min-height: 44px; font-weight: 520 }
+.example svg, footer a svg { width: 1em; height: 1em }
+.example a:last-child { color: var(--fade); font-weight: 440 }
+.samples { margin: 0; border: 0; font-size: 15px }
+.samples summary { width: fit-content; color: var(--fir); padding-block: 12px; font-weight: 520 }
+.samples div { display: flex; flex-wrap: wrap; column-gap: 22px }
+.samples a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 4px }
+.samples p { margin: 4px 0 12px; font-size: 15px; color: var(--fade) }
+aside { padding: clamp(22px, 2.4vw, 39px); background: #e7ede5; border-radius: 12px }
+aside h2 { font-size: clamp(24px, 2.12vw, 34px); line-height: 1.13 }
+ul { padding: 0; margin: 24px 0; list-style: none }
+li { padding: 13px 0; letter-spacing: -.018em; font-size: clamp(15px, 1.14vw, 18px) }
+li:first-child { padding-top: 0 }
+li:last-child { padding-bottom: 0 }
+li + li { border-top: 1px solid #c2cec1 }
+aside p { font-size: 14px; letter-spacing: -.012em; color: #4a544d; line-height: 1.5; margin-top: 15px }
+aside .solid { min-height: 51px; text-align: center; padding-inline: 8px }
+footer { align-items: center; gap: 22px; margin-top: 36px }
+footer p { color: var(--fade); font-size: 15px; max-width: 58ch }
+footer a { justify-self: end }
+@media (hover:hover) {
+  .example a:hover, footer a:hover, .jump:hover { color: var(--accent) }
+  .solid:hover { background: #285741 }
+}
+@media (max-width: 1030px) {
+  .brief { gap: 28px; grid-template-columns: 1fr minmax(284px, 33%) }
+  article { grid-template-columns: 132px 1fr; gap: 18px }
+  .cover { aspect-ratio: 1 }
+  .example { gap: 0 16px }
+  .example a { font-size: 14px }
+}
+@media (max-width: 850px) {
+  .mast { display: block; margin-bottom: 19px }
+  .mast h1 { font-size: clamp(42px, 7.5vw, 66px) }
+  .mast p { width: auto; max-width: 54ch; margin-top: 14px }
+  .jump { display: inline-flex; align-items: center; gap: 8px; color: var(--fir); margin-top: 4px }
+  .jump span { font-size: 21px }
+  .brief { grid-template-columns: minmax(0, 1fr); gap: 15px }
+  article { grid-template-columns: 28% 1fr; gap: 24px }
+  .cover { aspect-ratio: 1.32 }
+  aside { padding: 26px }
+  aside .solid { width: fit-content; min-width: 245px; padding-inline: 16px }
+  aside p { max-width: 63ch }
+}
+@media (max-width: 590px) {
+  .mast h1 { font-size: clamp(37px, 9.5vw, 56px) }
+  .mast p { max-width: 41ch }
+  .mast { margin-block: 32px 13px }
+  article { display: block; padding: 24px 0 14px }
+  .cover { width: 84px; aspect-ratio: 1.06; float: right; margin: 0 0 9px 16px; border-radius: 8px }
+  article h2 { font-size: 23px; padding-top: 2px }
+  article p { max-width: 100%; font-size: 15px; margin-top: 10px }
+  .example { clear: both }
+  aside { padding: 22px 20px; border-radius: 10px }
+  aside .solid { min-width: 0; width: 100%; padding-inline: 7px }
+  footer { margin-top: 30px; gap: 8px; padding: 24px 0 32px; grid-template-columns: 1fr }
+  footer a { justify-self: start }
+}
+@media (max-width: 367px) {
+  .cover { width: 70px; margin-left: 12px }
+  .example { gap: 0 11px }
+  .example a { font-size: 13px; gap: 3px }
+  .bar nav { gap: 10px }
+}

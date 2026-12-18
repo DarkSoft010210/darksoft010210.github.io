@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DarkSoft — сайты, боты и автоматизация</title>
+  <link rel="canonical" href="https://darksoft010210.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="DarkSoft — примеры работ">
+  <meta property="og:description" content="Откройте каталог с загрузкой Excel, запись в студию или бота. Выберите несколько демо и поделитесь одной ссылкой.">
+  <meta property="og:url" content="https://darksoft010210.github.io/">
+  <meta property="og:image" content="https://darksoft010210.github.io/share.jpg">
+  <meta property="og:image:alt" content="Каталог DarkSoft со светильником, посылкой, пачкой кофе и интерьером фотостудии.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="Каталог с загрузкой Excel, бронирование, Telegram-магазин, автоматизация CRM и другие проекты. Работающие примеры и исходный код на GitHub.">
+  <meta name="theme-color" content="#fafaf8">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/Onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./gallery.css">
+  <script type="module" src="./gallery.mjs"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="add" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m3.7 12.4 5.2 5.2L20 6.5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="6.8"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="chain" viewBox="0 0 24 24"><path d="m9 15 6-6m-5.8-.5 2.9-3a4.6 4.6 0 0 1 6.5 6.5l-3.1 3m-.7.4-2.9 3a4.6 4.6 0 0 1-6.5-6.5l3.1-3"/></symbol>
+  </svg>
+  <a class="skip" href="#work" data-i="skip">Перейти к работам</a>
+  <header class="frame bar">
+    <a class="brand" href="./"><img src="./mark.svg" alt="" width="34" height="30">DarkSoft</a>
+    <nav>
+      <button id="bio" type="button" data-i="about" aria-haspopup="dialog">О разработчике</button>
+      <a class="vendors" href="programs.html" data-programs>
+        <span data-i="program">Для сервисов</span><svg aria-hidden="true"><use href="#out"/></svg>
+      </a>
+      <a class="user" href="https://github.com/DarkSoft010210">GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+      <button id="lang" type="button" lang="en" aria-label="English">EN</button>
+    </nav>
+  </header>
+  <main class="frame" id="work" tabindex="-1">
+    <div class="mast">
+      <h1><span id="title">Примеры работ</span><sup id="number"></sup></h1>
+      <p id="intro">Выберите задачу, откройте демо или соберите несколько примеров в одну ссылку.</p>
+    </div>
+    <div class="tools" id="tools" hidden>
+      <div id="tabs" role="group"></div>
+      <button id="show-all" type="button" hidden><svg aria-hidden="true"><use href="#arrow"/></svg><span data-i="more"></span></button>
+      <label id="search"><svg aria-hidden="true"><use href="#glass"/></svg>
+        <input type="search" id="query" maxlength="96" autocomplete="off" spellcheck="false">
+      </label>
+      <button id="copy-pick" class="solid" type="button" hidden><svg aria-hidden="true"><use href="#chain"/></svg><span data-i="link"></span></button>
+    </div>
+    <div id="count" aria-live="polite" class="sr"></div>
+    <section id="gallery"></section>
+    <div id="none" hidden>
+      <h2 data-i="nothing"></h2>
+      <p data-i="try"></p>
+      <button class="solid" type="button" id="reset" data-i="reset"></button>
+    </div>
+    <div id="fallback">
+      <p>Открыть демо · Open a demo</p>
+      <ul>
+        <li><a href="./lighting-catalog-xlsx/">Каталог света · Lighting catalogue</a></li>
+        <li><a href="./ai-rag-telegram-assistant/">Поддержка · Store help desk</a></li>
+        <li><a href="./studio-booking-calendar/">Фотостудия · Studio booking</a></li>
+        <li><a href="./telegram-shop-yookassa-bot/">Магазин в Telegram · Coffee shop</a></li>
+        <li><a href="./n8n-crm-sheets-sync-templates/">Журнал CRM · CRM intake</a></li>
+        <li><a href="./turnkey-landing-mvp-starter/">Смета · Furniture configurator</a></li>
+        <li><a href="./pricebook-diff/">Сверка прайсов · Pricebook Diff</a></li>
+        <li><a href="./browser-automation-playwright-kit/">Выгрузка · Browser data collection</a></li>
+        <li><a href="./price-monitor-automation/">Поставщики · Supplier comparison</a></li>
+        <li><a href="./telegram-lead-monitor-crm/">Заявки · Request inbox</a></li>
+        <li><a href="./discord-community-moderation-bot/">Discord · Support desk</a></li>
+        <li><a href="./vps-docker-devops-toolkit/">Копии SQLite · Database recovery</a></li>
+      </ul>
+    </div>
+  </main>
+  <aside class="basket" id="basket" hidden>
+    <button id="preview" type="button"><span id="chosen"></span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button class="solid" id="copy" type="button"><svg aria-hidden="true"><use href="#chain"/></svg><span data-i="link"></span></button>
+    <button class="icon" id="clear" type="button"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </aside>
+  <footer class="frame">
+    <div class="credits">
+      <a class="brand" href="./"><img src="./mark.svg" alt="" width="27" height="24">DarkSoft</a>
+      <span data-i="note">Во всех примерах используются вымышленные данные.</span>
+    </div>
+    <div class="contact">
+      <div>
+        <a href="https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml"><span data-i="questions">Вопрос по проекту</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a href="programs.html" data-programs><span data-i="offer">Предложить интеграцию</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <p data-i="rights">Вопросы и предложения попадают в публичные обсуждения на GitHub. Не добавляйте личные данные и ключи.</p>
+    </div>
+  </footer>
+  <template id="card">
+    <article>
+      <a class="launch">
+        <div class="cover"><img alt="" width="620" height="410"></div>
+        <div class="heading"><h2></h2><svg aria-hidden="true"><use href="#out"/></svg></div>
+      </a>
+      <button class="choose" type="button"><svg aria-hidden="true"><use href="#add"/></svg></button>
+      <p></p>
+      <div class="row">
+        <button type="button" class="walk" aria-haspopup="dialog"><span></span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <a class="code"><span></span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </article>
+  </template>
+  <dialog id="detail" aria-labelledby="name">
+    <button class="icon close" id="exit" type="button"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <div id="body"></div>
+    <div id="detail-message" role="status"></div>
+  </dialog>
+  <dialog id="manual" aria-labelledby="manual-title">
+    <button class="icon close" id="return" type="button"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="manual-title" data-i="manual"></h2>
+    <p data-i="fallback"></p>
+    <input id="address" type="text" readonly>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
