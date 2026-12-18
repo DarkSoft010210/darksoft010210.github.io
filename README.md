@@ -11,6 +11,7 @@
 | Сценарий | Что проверить |
 | --- | --- |
 | [Каталог, прайс и CRM](https://darksoft010210.github.io/?pick=lighting,pricebook,intake) | Сравнить две версии прайса, обновить подборку в каталоге и передать заявку в CRM без дублей. |
+| [Интеграции с CRM и повторные вебхуки](https://darksoft010210.github.io/?pick=intake,webhooks) | Найти повтор заказа в журнале CRM. В DeliveryDiff проверить, чем повторная доставка с новой суммой отличается от обычной повторной отправки. |
 | [Сбор данных и закупка](https://darksoft010210.github.io/?pick=collector,suppliers) | Проследить повтор записи на двух страницах. Загрузить CSV в сравнение предложений и изменить размер партии. |
 | [Услуги и калькуляторы](https://darksoft010210.github.io/?pick=booking,shelf) | Перенести время съёмки, затем собрать стеллаж и выгрузить смету. |
 | [Из чата в очередь](https://darksoft010210.github.io/?pick=support,inbox) | Выбрать «Проблема с заказом» в чате и скачать карточку JSON. В очереди открыть «Из поддержки», добавить карточку и сменить статус. При повторном импорте он сохранится. |
@@ -27,7 +28,7 @@
 
 ## English
 
-Choose a demo or open **Walkthrough** to see a task, expected result and limitations. Use **+** on any projects and copy the selection link. The [English sample list](https://darksoft010210.github.io/?lang=en&pick=pricebook,support) opens two bilingual tools. The other project demos use Russian interfaces with English walkthroughs and repository notes.
+Choose a demo or open **Walkthrough** to see a task, expected result and limitations. Use **+** on any projects and copy the selection link. The [English sample list](https://darksoft010210.github.io/?lang=en&pick=pricebook,webhooks,support) opens three bilingual tools. Other demos use Russian interfaces with English walkthroughs and repository notes.
 
 For a public technical question, use the [project form](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=demo-question.yml). The [developer programs page](https://darksoft010210.github.io/programs-en.html) describes three concrete tests for API sandboxes, object storage and mobile devices. To [suggest an integration](https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml), include the project, official terms, supported regions, free quota and expiry. Issues are public. Keep personal details and private codes out of them.
 

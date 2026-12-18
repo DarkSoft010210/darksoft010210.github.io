@@ -73,6 +73,7 @@ test("short task descriptions lead to the relevant demo in either language",()=>
     intake:["Заявка с сайта в Google Sheets","webhook to Google Sheets"],
     shelf:["Лендинг с калькулятором мебели","a furniture configurator"],
     pricebook:["Сравнение двух прайсов","сравнить два CSV","update stock from CSV"],
+    webhooks:["Сравнение вебхуков","повторный вебхук","webhook retries","DeliveryDiff","TypeScript"],
     collector:["Парсинг цен поставщиков","scrape prices with Playwright"],
     suppliers:["Сравнить поставщиков с доставкой","compare suppliers and shipping"],
     inbox:["Заявки в Телеграм","Telegram request inbox"],
@@ -112,6 +113,8 @@ test("permalinks strip free text and only resolve known pages",()=>{
     assert.equal(readState(new URL(url).search).detail,item.id);
   }
   assert.equal(demo(byId.get("pricebook"),"en"),base+"pricebook-diff/?lang=en&filter=review");
+  assert.equal(demo(byId.get("webhooks"),"ru"),base+"deliverydiff/");
+  assert.equal(demo(byId.get("webhooks"),"en"),base+"deliverydiff/?lang=en");
   assert.equal(new URL(demo(byId.get("shelf"),"ru")).hash,"#design");
 });
 
@@ -138,6 +141,6 @@ test("the sitemap contains each public demo, both program pages and the gallery 
   assert.equal(readFileSync(new URL("../docs/robots.txt",import.meta.url),"utf8").trim(),"Sitemap: "+base+"sitemap.xml");
   const xml=readFileSync(new URL("../docs/sitemap.xml",import.meta.url),"utf8");
   const actual=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]);
-  const expected=[base,base+"programs.html",base+"programs-en.html",base+"deliverydiff/",...projects.map(p=>base+p.repo+"/")];
+  const expected=[base,base+"programs.html",base+"programs-en.html",...projects.map(p=>base+p.repo+"/")];
   assert.deepEqual(actual.sort(),expected.sort());
 });

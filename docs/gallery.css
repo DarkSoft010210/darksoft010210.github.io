@@ -76,6 +76,7 @@ article { position: relative; display: flex; flex-direction: column; min-width: 
 .coffee img { width: 82%; height: 91%; margin: auto }
 .intake { background: #214e43 }
 .pricebook { background: #f5cc8c }
+.webhooks { background: #263d55 }
 .collector { background: #b9d1f6 }
 .suppliers { background: #e2e8b3 }
 .suppliers img { width: 78%; height: 80%; margin: auto; transform: rotate(-6deg) }

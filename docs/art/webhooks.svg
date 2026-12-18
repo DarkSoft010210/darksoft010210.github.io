@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Две доставки одного заказа с разными суммами</title>
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.25" fill="#c6e4ff" opacity=".18"/>
+    </pattern>
+    <path id="paper" d="M0 10Q0 0 10 0H182Q192 0 192 10V214l-16-9-16 9-16-9-16 9-16-9-16 9-16-9-16 9-16-9-16 9-16-9-16 9Z"/>
+    <g id="receipt" stroke="#1b3444">
+      <use href="#paper" transform="translate(4 9)" fill="#14293b" opacity=".75"/>
+      <use href="#paper" fill="#fff6de" stroke-width="4"/>
+      <rect x="17" y="16" width="32" height="31" rx="6" fill="#c9e6d3" stroke-width="3"/>
+      <path d="M29 24c-4 0 1 7-5 7 6 0 1 8 5 8m8-15c4 0-1 7 5 7-6 0-1 8-5 8" stroke-width="2.6"/>
+      <path d="M62 23h89M62 37h55" stroke-width="6"/>
+      <path d="M19 63h154" stroke-width="2.5" stroke-dasharray="6 7"/>
+      <path d="M19 83h47m81 0h24M19 99h88m40 0h24" stroke-width="5"/>
+      <path d="M19 174h154" stroke-width="2.5" stroke-dasharray="6 7"/>
+      <path d="M23 187h40m8 0h16" stroke-width="4" opacity=".45"/>
+    </g>
+    <g id="digits" stroke="#172f40" stroke-width="5.6">
+      <path d="M0 6C1-3 17-3 17 6c0 6-13 12-17 20h18"/>
+      <path d="M65 13C53 17 48 13 48 7c0-10 17-10 17 1v10c0 7-6 10-14 7"/>
+      <rect x="76" width="17" height="26" rx="8"/>
+    </g>
+  </defs>
+  <path d="M0 0h600v400H0Z" fill="url(#dots)"/>
+  <g transform="translate(81 66) rotate(-8 96 107)">
+    <use href="#receipt"/>
+    <rect x="16" y="116" width="160" height="44" rx="6" fill="#c1dfd7"/>
+    <g transform="translate(50 125)">
+      <use href="#digits"/>
+      <path d="M37 26V0L21 18h20" stroke="#172f40" stroke-width="5.6"/>
+    </g>
+  </g>
+  <g transform="translate(323 109) rotate(7 96 107)">
+    <use href="#receipt"/>
+    <rect x="16" y="116" width="160" height="44" rx="6" fill="#ffb394"/>
+    <g transform="translate(50 125)">
+      <use href="#digits"/>
+      <path d="M24 0h17L28 26" stroke="#172f40" stroke-width="5.6"/>
+    </g>
+  </g>
+  <g stroke="#c1f3db" stroke-width="7">
+    <path d="M246 42c68-34 126-8 145 38m-30-13 30 14 9-31"/>
+    <path d="M347 355c-55 31-119 9-143-36m30 12-31-13-8 31"/>
+  </g>
+  <g transform="translate(297 203)">
+    <circle r="42" cy="5" fill="#172f40" opacity=".45"/>
+    <circle r="40" fill="#ffd46a" stroke="#1b3444" stroke-width="4"/>
+    <path d="M-14-6h28m-28 13h28M11-17l-22 34" stroke="#1b3444" stroke-width="6"/>
+  </g>
+</svg>

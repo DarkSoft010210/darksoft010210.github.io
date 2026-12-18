@@ -74,6 +74,16 @@ export const projects=[
      "The browser app and Python CLI produce reports locally. Each input is limited to 10,000 rows and 2 MiB."],
     "?filter=review","?lang=en&filter=review"),
 
+  entry("webhooks","deliverydiff","webhooks.svg","automation data","JavaScript · TypeScript · MIT",
+    "проверка сравнение сравнить повторный доставка вебхук вебхуки CRM оповещение дубли идемпотентность уведомления JSON webhook retries retry conflict duplicate events",
+    ["Повторные вебхуки","Проверьте, почему магазин прислал две суммы для одного заказа.",
+     "У события с одним номером изменилось поле /order/amount. Во второй доставке замените 2790 на 2490. Останутся только номер попытки и время. Уберите исключения и проверьте оба различия.",
+     "DeliveryDiff сравнивает два JSON в браузере. В отчёт попадают пути полей без значений. Утилита не проверяет статус оплаты и не отправляет запросов в CRM."],
+    ["DeliveryDiff","Compare webhook retries and spot a changed amount under the same event ID.",
+     "Look for /order/amount. Replace 2790 with 2490 in the second delivery. Only the attempt number and delivery time now differ. Clear the exclusions to inspect both changes.",
+     "The browser compares two JSON payloads locally. Reports list field paths without values. The demo does not confirm payments or contact a CRM."],
+    "","?lang=en"),
+
   entry("collector","browser-automation-playwright-kit","collector.svg","automation data","Playwright · Python · CSV",
     "сборка сбор данных парсер парсинг страница браузер прайс цены поставщик выгрузка csv скрейпинг scraping scrape prices parser page screenshot chromium",
     ["Сбор данных с сайта","Проверьте, как из 37 строк на четырёх страницах получились 34 предложения.",

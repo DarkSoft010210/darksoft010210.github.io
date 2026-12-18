@@ -43,15 +43,16 @@ def layout(page):
 
 
 def overview(page, base):
-    assert page.locator("article").count() == 12
+    assert page.locator("article").count() == 13
     page.evaluate("document.fonts.ready")
     page.evaluate("Promise.all(Array.from(document.images).map(i=>{i.loading='eager';return i.decode()}))")
-    assert page.locator("article img").count() == 12
+    assert page.locator("article img").count() == 13
     layout(page)
     for phrase, target in [
         ("Нужен телеграм-бот для магазина с оплатой", "coffee"),
         ("support bot for Discord", "discord"),
         ("Сравнение двух прайсов", "pricebook"),
+        ("Сравнение вебхуков", "webhooks"),
     ]:
         page.fill("#query", phrase)
         assert page.locator("article").count() == 1
@@ -92,7 +93,7 @@ def overview(page, base):
     page.wait_for_selector("#detail", state="hidden")
     assert page.url == share and page.locator(".walk").first.evaluate("b=>b===document.activeElement")
     page.click("#show-all")
-    assert page.locator("article").count() == 12
+    assert page.locator("article").count() == 13
     page.click("#clear")
     assert page.is_hidden("#basket")
     page.click("#bio")
@@ -182,6 +183,14 @@ def direct_load(browser, base):
     # A permission failure must leave the intended URL available without clipboard access.
     page = browser.new_page(viewport={"width": 320, "height": 650})
     page.add_init_script("Object.defineProperty(navigator,'clipboard',{value:undefined})")
+    page.goto(base + "?lang=en&pick=intake,webhooks")
+    assert page.locator("article h2").all_inner_texts() == ["From a form to a CRM", "DeliveryDiff"]
+    card = page.locator('[data-id="webhooks"]')
+    assert card.locator(".launch").get_attribute("href") == LIVE + "deliverydiff/?lang=en"
+    assert card.locator(".code").get_attribute("href") == "https://github.com/DarkSoft010210/deliverydiff"
+    card.locator(".walk").click()
+    assert "/order/amount" in page.inner_text("#detail")
+    layout(page)
     page.goto(base + "?lang=en&work=pricebook")
     page.wait_for_selector("#detail[open]")
     page.click(".copy-one")
@@ -199,7 +208,7 @@ def direct_load(browser, base):
     page.close()
     plain = browser.new_page(java_script_enabled=False)
     plain.goto(base)
-    assert plain.locator("#fallback a:visible").count() == 12
+    assert plain.locator("#fallback a:visible").count() == 13
     plain.click("footer [data-programs]")
     assert plain.locator("article").count() == 3
     plain.click("#lang")
