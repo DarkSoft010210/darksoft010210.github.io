@@ -148,7 +148,10 @@ def check_programs(page, base):
         assert page.locator("#proposal .solid").get_attribute("href") == (
             "https://github.com/DarkSoft010210/DarkSoft010210/issues/new?template=developer-program.yml"
         )
-        assert page.locator(".example a").count() == 6
+        assert page.locator(".example a").count() == 7
+        comparer = page.locator('article:has(.intake) a[href*="/deliverydiff/"]')
+        assert comparer.is_visible()
+        assert comparer.get_attribute("href") == LIVE + "deliverydiff/" + ("?lang=en" if language == "en" else "")
         page.click(".samples summary")
         for side in ("before", "after"):
             name = "mobile-" + side + ".csv"

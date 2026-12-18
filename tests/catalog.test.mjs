@@ -121,6 +121,8 @@ test("contact links use the two public GitHub forms without pre-filled user data
   for(const page of ["programs.html","programs-en.html"]) {
     const source=readFileSync(new URL("../docs/"+page,import.meta.url),"utf8");
     assert.ok(source.includes(formUrl("developer-program")));
+    const comparer=base+"deliverydiff/"+(page==="programs-en.html"?"?lang=en":"");
+    assert.ok(source.includes('href="'+comparer+'"'));
     assert.equal(source.match(/<article>/g).length,3);
     assert.ok(source.includes('rel="canonical" href="'+base+page+'"'));
     assert.doesNotMatch(source,/<script|<form/);
@@ -136,6 +138,6 @@ test("the sitemap contains each public demo, both program pages and the gallery 
   assert.equal(readFileSync(new URL("../docs/robots.txt",import.meta.url),"utf8").trim(),"Sitemap: "+base+"sitemap.xml");
   const xml=readFileSync(new URL("../docs/sitemap.xml",import.meta.url),"utf8");
   const actual=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]);
-  const expected=[base,base+"programs.html",base+"programs-en.html",...projects.map(p=>base+p.repo+"/")];
+  const expected=[base,base+"programs.html",base+"programs-en.html",base+"deliverydiff/",...projects.map(p=>base+p.repo+"/")];
   assert.deepEqual(actual.sort(),expected.sort());
 });
